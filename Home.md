@@ -15,5 +15,5 @@
 - [Обработка сигналов](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9E%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D1%81%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB%D0%BE%D0%B2) - 2 недели
 - [Пул потоков](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9F%D1%83%D0%BB-%D0%BF%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%B2) - 1 неделя
 - [FIFO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-FIFO) - 2 недели
-- [coroutine](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9A%D0%BE%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C) - до 27 декабря
+- [coroutine](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9A%D0%BE%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C) - до 27 декабря, обязательная
 - [flat-combine](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-Flat-Combine=) - до 27 декабря
