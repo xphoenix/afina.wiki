@@ -1,6 +1,7 @@
 # Flat Combine
 - Оригинальная публикация алгоритма: https://www.cs.bgu.ac.il/~hendlerd/papers/flat-combining.pdf
 - Оригинальная реализация авторов алгоритма: https://github.com/mit-carbon/Flat-Combining
+- Как сохранять флаг внутри указателя: https://en.wikipedia.org/wiki/Tagged_pointer
 
 # Задача
 Реализовать flat-combine поверх std::map контейнера как реализацию интерфейса ```Storage```. Посмотреть на изменение производительности по сравнению с остальными реализациями хранилищ из проекта (global_lock, shared_lock, stripped_lock)
