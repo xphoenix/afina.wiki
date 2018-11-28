@@ -74,14 +74,14 @@ public:
      * as current thread is alive or got called detach method
      */
     pending_operation *get_slot() {
-        pending_operation *result = _slot.get();
+        Slot *result = _slot.get();
         if (result == nullptr) {
-            result = new pending_operation();
+            result = new Slot();
             // TODO: setup usage bit in the pointer
             _slot.set(result);
         }
 
-        return result;
+        return result->user_op;
     }
 
     /**
@@ -89,6 +89,7 @@ public:
      * slot gets complete, in other words until slot.complete() returns false
      */
     void apply_slot(pending_operation &slot) {
+        Slot *slot = reinterpret_cast<Slot *>(((void *)&slot) - containerof(Slot, user_op));
         // TODO: assert slot params
         // TODO: enqueue slot if needs
         // TODO: try to become executor (cquire lock)
