@@ -14,7 +14,7 @@
 | 2 | [Блокирующий IO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%91%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4) | 19/09 | 03/10 | обязательная |
 | 3 | [Пул потоков](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9F%D1%83%D0%BB-%D0%BF%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%B2) | 06/10 | 20/10 | - |
 | 4 | [Асинхронный IO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%90%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4) #1 | 10/10 | 24/10 | - |
-| 5 | [Асинхронный IO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%90%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4) #2 | 24/10 | 07/11 | - |
+| 5 | [Асинхронный IO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%90%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4) #2 | 24/10 | 07/11 | обязательная |
 
 #### еще не выданные
 Описания ниже могут НЕ соответствовать тому, что нужно сделать, т.к остались с прошлого года. Читать на свой страх и риск
@@ -23,7 +23,7 @@
 |---------------|----------|-------------|----------| ------- |
 | 5 | [FIFO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-FIFO) | 14/03 | 28/03 | - |
 | 6 | [Кооперативная многозадачность](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9A%D0%BE%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C) | 21/03 | 04/04 | обязательная |
-| 7 | [flat-combine](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-Flat-Combine=) | 18/04 | 02/05 | обязательная |
+| 7 | [flat-combine](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-Flat-Combine=) | 18/04 | 02/05 |  |
 
 #### В переработке
 Мы бы хотели включить эти домашки, но пока не смоги, может чуть позже...
