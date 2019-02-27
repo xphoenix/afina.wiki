@@ -12,13 +12,13 @@
 |---------------|----------|-------------|----------| ------- |
 | 1 | [Контейнеры](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9A%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D1%8B) | 20/02 | 06/03 | - |
 | 2 | [Блокирующий IO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%91%D0%BB%D0%BE%D0%BA%D0%B8%D1%80%D1%83%D1%8E%D1%89%D0%B8%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4) | 21/02 | 11/03 | обязательная |
+| 3 | [Пул потоков](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9F%D1%83%D0%BB-%D0%BF%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%B2) | 27/02 | 16/03 | - |
 
 #### еще не выданные
 Описания ниже могут НЕ соответствовать тому, что нужно сделать, т.к остались с прошлого года. Читать на свой страх и риск
 
 | Номер | Описание | Дата выдачи | deadline | Notes   |
 |---------------|----------|-------------|----------| ------- |
-| 3 | [Пул потоков](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%9F%D1%83%D0%BB-%D0%BF%D0%BE%D1%82%D0%BE%D0%BA%D0%BE%D0%B2) | 06/10 | 20/10 | - |
 | 4 | [Асинхронный IO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%90%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4) #1 | 10/10 | 24/10 | - |
 | 5 | [Асинхронный IO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-%D0%90%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9-%D0%B2%D0%B2%D0%BE%D0%B4-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4) #2 | 24/10 | 07/11 | обязательная |
 | 5 | [FIFO](https://github.com/xphoenix/afina/wiki/%D0%94%D0%97-FIFO) | 14/03 | 28/03 | - |
