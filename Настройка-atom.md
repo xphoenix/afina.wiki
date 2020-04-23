@@ -23,6 +23,7 @@
   - https://atom.io/packages/ide-ccls: Учит atom обращается к ccls во время работы как IDE
   - https://atom.io/packages/project-manager: Добавляет в atom концепцию "проектов"
   - https://atom.io/packages/file-icons: Добавляет иконки к файлам
+  - https://github.com/andrew-d-jackson/atom-clang-format: форматирует код
 - Добавляет проект afina:
   - ```ctrl+shift+P```: ```Edit projects```
   - В открывшийся cjson добавляем:
