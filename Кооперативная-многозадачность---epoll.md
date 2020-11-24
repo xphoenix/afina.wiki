@@ -24,6 +24,11 @@ struct socket_info {
     int result_code;
 }
 
+// Gets called by Engine once all coroutines gets blocked. As coroutine is only get blocked inside read/write/accept 
+// operations it means that we did all possible IO on non-blocking sockets. Now it is time to call epoll_wait.
+//
+// Once operation system tells that some sockets is ready to continue IO it just needs to unblock corresponding
+// coroutines then Engine will just schedule one of it and continue to IO (see Engine#idle_context)
 void unblocker() {
    n = epoll_wait(....);
    for (auto i = 0; i < n; i++) {
